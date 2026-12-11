@@ -1,0 +1,29 @@
+[
+  {
+    "nombre": "Señales",
+    "palabras": [
+      {"palabra": "TRISTEZA", "pista": "Sentirse triste durante semanas, sin una causa clara, puede ser una señal de depresión."},
+      {"palabra": "AISLAMIENTO", "pista": "Alejarse de amigos y familia es una señal frecuente. No es antipatía: es parte de lo que se siente."},
+      {"palabra": "INSOMNIO", "pista": "Dormir muy poco, o dormir demasiado, puede acompañar a la depresión."},
+      {"palabra": "AGOTAMIENTO", "pista": "El cansancio constante, incluso sin hacer nada, también es un síntoma. No es un defecto de carácter."}
+    ]
+  },
+  {
+    "nombre": "Mitos",
+    "palabras": [
+      {"palabra": "DEBILIDAD", "pista": "Mito: la depresión no es debilidad. Es una condición de salud que se puede tratar."},
+      {"palabra": "EXAGERACION", "pista": "Mito: no es exagerar ni 'hacerse el drama'. Lo que la persona siente es real."},
+      {"palabra": "CAPRICHO", "pista": "Mito: no es un capricho ni algo que se quite 'echándole ganas'."},
+      {"palabra": "PEREZA", "pista": "Mito: no es pereza. La falta de energía es un síntoma, no una elección."}
+    ]
+  },
+  {
+    "nombre": "Apoyo",
+    "palabras": [
+      {"palabra": "ESCUCHAR", "pista": "Escuchar sin juzgar ni dar sermones es una de las mejores formas de acompañar."},
+      {"palabra": "TERAPIA", "pista": "Hablar con un profesional ayuda. Pedir ayuda es un acto de valentía."},
+      {"palabra": "COMPAÑIA", "pista": "Estar presente, aunque sea en silencio, le dice a alguien que no está solo."},
+      {"palabra": "ESPERANZA", "pista": "La depresión se puede tratar y las personas mejoran. Hay salida, y no hay que buscarla solo."}
+    ]
+  }
+]
